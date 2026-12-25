@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Елена Тельнова — сайты и чат-боты на заказ</title>
+  <meta name="description" content="Елена Тельнова создаёт сайты и чат-ботов для компаний и частных специалистов. Бесплатный план сайта, примеры работ и этапы разработки.">
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="header wrap">
+    <a class="identity" href="#top">Елена Тельнова</a>
+    <nav aria-label="Разделы сайта">
+      <a href="#works">Примеры работ</a>
+      <a href="#services">Услуги</a>
+      <a href="#about">Обо мне</a>
+    </nav>
+    <a class="header-contact" href="#contact">Обсудить проект</a>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Делаю сайты<br class="desktop-break"> и чат-ботов</h1>
+        <p>Для компаний и частных специалистов. Сайт помогает клиенту разобраться в ваших услугах и оставить заявку. Бот отвечает на частые вопросы и передаёт обращения вам. <a href="#site-plan">План сайта составлю бесплатно</a>.</p>
+        <div class="actions">
+          <a class="button" href="#contact">Обсудить проект</a>
+          <a class="text-link" href="#works">Посмотреть примеры <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <img class="portrait" src="images/portrait.png" alt="Елена Тельнова" width="1122" height="1402" fetchpriority="high">
+    </section>
+
+    <section class="works wrap" id="works" aria-labelledby="works-title">
+      <h2 id="works-title">Избранные работы</h2>
+      <div class="site-projects">
+        <article class="project">
+          <a class="project-image" href="https://mebel-md.ru/" aria-label="Открыть сайт мебельной компании">
+            <img src="images/furniture-site.jpg" alt="Первый экран сайта мебельной компании с фотографией кухни и кнопкой заявки" width="1170" height="745" loading="lazy">
+          </a>
+          <h3>Сайт с каталогом для мебельной компании</h3>
+          <dl class="project-summary">
+            <div><dt>Задача</dt><dd>Показать готовые работы и дать возможность запросить расчёт.</dd></div>
+            <div><dt>Что сделала</dt><dd>Собрала каталог по видам мебели и добавила форму заявки.</dd></div>
+            <div><dt>Итог</dt><dd>Клиент запрашивает расчёт на сайте, а заявка приходит компании в Телеграм.</dd></div>
+          </dl>
+          <a class="text-link" href="https://mebel-md.ru/">Открыть сайт <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project">
+          <a class="project-image" href="https://lleila83.github.io/zapas-na-shov/" aria-label="Открыть учебный сайт ателье">
+            <img src="images/atelier-site.jpg" alt="Первый экран сайта ателье «Запас на шов»" width="1170" height="745" loading="lazy">
+          </a>
+          <p class="project-note">Учебный проект</p>
+          <h3>Сайт ателье «Запас на шов»</h3>
+          <dl class="project-summary">
+            <div><dt>Задача</dt><dd>Объяснить, с какими вещами можно прийти в ателье.</dd></div>
+            <div><dt>Что сделала</dt><dd>Собрала услуги и примеры переделок на одной странице.</dd></div>
+            <div><dt>Итог</dt><dd>На первом экране есть кнопка «Прислать фото вещи», чтобы начать с конкретного вопроса.</dd></div>
+          </dl>
+          <a class="text-link" href="https://lleila83.github.io/zapas-na-shov/">Открыть сайт <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <article class="bot-project" aria-labelledby="bot-title">
+        <div class="bot-copy">
+          <p class="project-note">Демонстрационная версия</p>
+          <h3 id="bot-title">Чат-бот для вопросов и заявок</h3>
+          <p>Собрала помощника для мебельной компании. Он отвечает на частые вопросы по сведениям компании и предлагает связаться с мастером, когда вопрос требует уточнения.</p>
+        </div>
+        <div class="chat">
+          <p class="chat-title">Пример диалога с ботом</p>
+          <p class="bubble bot-bubble">Здравствуйте! Что хотите узнать?</p>
+          <div id="chat-output" class="chat-output" aria-live="polite"></div>
+          <div class="chat-choices" aria-label="Выберите вопрос">
+            <button type="button" data-question="price">От чего зависит цена?</button>
+            <button type="button" data-question="master">Как связаться с мастером?</button>
+          </div>
+          <noscript><p>Мастер уточняет размеры, материалы и детали. После этого можно обсудить стоимость.</p></noscript>
+        </div>
+      </article>
+
+      <article class="channel-project">
+        <div>
+          <p class="project-note">Пробный проект</p>
+          <h3>Помощник для канала в Телеграме</h3>
+        </div>
+        <p>Владелец присылает фотографию и описание. Бот готовит черновик текста, владелец проверяет его и решает, когда опубликовать. Этот путь от фотографии до публикации проверила в закрытом канале.</p>
+      </article>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 id="services-title">Чем могу помочь</h2>
+        <div class="services-list">
+          <article>
+            <h3>Сайты</h3>
+            <p>Подскажу, какой сайт подойдёт вашей задаче. Если клиенту нужно увидеть цены, примеры и контакты, может хватить одной страницы.</p>
+            <ul>
+              <li><strong>Сайт-визитка.</strong> Услуги, работы и контакты на одной странице.</li>
+              <li><strong>Сайт с каталогом.</strong> Товары или работы по разделам.</li>
+              <li><strong>Многостраничный сайт.</strong> Отдельные страницы для услуг.</li>
+              <li><strong>Обновление сайта.</strong> Пересмотрю страницы и форму заявки на вашем сайте.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Чат-боты</h3>
+            <p>Если люди каждый день спрашивают об одном и том же, часть переписки можно передать боту. Он ответит по вашим правилам, уточнит детали и передаст обращение.</p>
+            <ul><li>Ответы на частые вопросы</li><li>Сбор заявок и запросов на запись</li><li>Уведомления о новых обращениях в Телеграме</li></ul>
+          </article>
+        </div>
+        <div class="site-plan" id="site-plan">
+          <div>
+            <h3>План сайта бесплатно</h3>
+            <p>Задам несколько вопросов о вашем деле, посмотрю, что предлагают конкуренты, и составлю план.</p>
+          </div>
+          <div>
+            <p>В плане покажу, какие разделы нужны, в каком порядке их поставить, о чём рассказать в каждом и где сделать кнопку заявки.</p>
+            <a class="text-link" href="#contact">Обсудить план сайта <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Обо мне</h2>
+      <div>
+        <h3>Елена Тельнова</h3>
+        <p>Я начинаю с того, как клиент находит вас и что ему нужно узнать перед заказом. Для сайта это помогает выбрать нужные страницы и материалы. Для бота — понять, какие вопросы он может закрыть сам и в какой момент нужно подключить человека.</p>
+      </div>
+    </section>
+
+    <section class="process wrap" aria-labelledby="process-title">
+      <h2 id="process-title">Как мы будем работать</h2>
+      <ol class="steps">
+        <li><h3>Разбираем задачу</h3><p>Вы рассказываете, чем занимаетесь и о чём вас спрашивают клиенты. Для сайта предложу план, для бота обсудим, какие вопросы он будет решать.</p></li>
+        <li><h3>Договариваемся о работе</h3><p>До начала согласуем объём работы, срок и стоимость. Для разработки сайта закрепим это в договоре.</p></li>
+        <li><h3>Показываю первую версию</h3><p>Покажу оформление и страницы сайта или дам попробовать диалог с ботом. По вашим замечаниям внесу правки.</p></li>
+        <li><h3>Проверяем и запускаем</h3><p>Проверю сайт на телефоне и компьютере. Пройду основные сценарии бота и проверю, что заявки доходят.</p></li>
+      </ol>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <h2 id="contact-title">Расскажите о своей задаче</h2>
+        <div>
+          <p>Если нужен сайт, начнём с бесплатного плана. Если нужен чат-бот, обсудим, на какие вопросы он будет отвечать и как передавать вам обращения. Подскажу, с чего начать, и назову ориентир по срокам и стоимости.</p>
+          <p class="contact-phone">+7 916 831-31-91</p>
+          <div class="contact-actions">
+            <a class="button" href="tel:+79168313191">Позвонить</a>
+            <a class="button write-link" href="https://t.me/Lleila83" target="_blank" rel="noopener">Написать в Телеграме</a>
+          </div>
+          <a class="contact-link" href="sms:+79168313191">Написать СМС</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>Елена Тельнова</span>
+    <a href="#top">К началу ↑</a>
+  </footer>
+</body>
+</html>
