@@ -250,3 +250,8 @@ p { color: var(--muted); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.copy-status { margin: 12px 0 0; }
+.copy-status:empty { display: none; }
+[hidden] { display: none !important; }
+button.button { border: 0; font: inherit; font-weight: 700; cursor: pointer; }

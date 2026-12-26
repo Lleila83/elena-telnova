@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Елена Тельнова — сайты и чат-боты на заказ</title>
   <meta name="description" content="Елена Тельнова создаёт сайты и чат-ботов для компаний и частных специалистов. Бесплатный план сайта, примеры работ и этапы разработки.">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script src="demo.js" defer></script>
 </head>
 <body>
@@ -199,10 +199,11 @@
           <p>Если нужен сайт, начнём с бесплатного плана. Если нужен чат-бот, обсудим, на какие вопросы он будет отвечать и как передавать вам обращения. Подскажу, с чего начать, и назову ориентир по срокам и стоимости.</p>
           <p class="contact-phone">+7 916 831-31-91</p>
           <div class="contact-actions">
-            <a class="button" href="tel:+79168313191">Позвонить</a>
+            <a class="button" id="call" href="tel:+79168313191">Позвонить</a>
             <a class="button write-link" href="https://t.me/Lleila83" target="_blank" rel="noopener">Написать в Телеграме</a>
           </div>
-          <a class="contact-link" href="sms:+79168313191">Написать СМС</a>
+          <a class="contact-link" href="sms:+79168313191" id="sms">Написать СМС</a>
+          <p class="copy-status" id="copy-status" role="status"></p>
         </div>
       </div>
     </section>
@@ -212,5 +213,6 @@
     <span>Елена Тельнова</span>
     <a href="#top">К началу ↑</a>
   </footer>
+  <script src="contact.js?v=1"></script>
 </body>
 </html>
